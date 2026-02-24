@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="40703d16-bd35-4432-99e2-cb5186e2578a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../unique-id-generator/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../unique-id-generator/api/unique_id_generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../unique-id-generator/core/snowflake.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/alembic.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/apps/url_shorten/utils/unique_id_generate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/database/postgres_manager/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/database/postgres_manager/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/database/postgres_manager/utils/sharding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/database/redis/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/database/redis/redis_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/dependency/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/middleware/profiler/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/middleware/rate_limiter/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/middleware/rate_limiter/token_bucket.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/middleware/rate_limiter/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../system_designs/url_shortener/core/middleware/rate_limiter/utils/token_bucket.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/home/shehroz/my_work/system-design-practice/rate-limiter" value="39LHsINtAE50BizI4tneODB4FRN" />
+      <entry key="_/home/shehroz/my_work/system-design-practice/rate-limiter_v2" value="39eQXE3QCoSfOa5qvEbzR7ieH7y" />
+    </persistenceIdMap>
+  </component>
+  <component name="CopilotUserSelectedModel">
+    <selectedModels>
+      <entry key="edit-panel" value="GPT-5 mini" />
+      <entry key="chat-panel" value="GPT-5 mini" />
+      <entry key="agent-panel" value="GPT-5 mini" />
+    </selectedModels>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="39LHsINtAE50BizI4tneODB4FRN" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/shehroz/my_work/system-design-practice/rate-limiter_v2"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/core/middleware/rate_limiter/utils" />
+      <recent name="$PROJECT_DIR$/core/middleware/rate_limiter" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-4762d8aabb82-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.173" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="40703d16-bd35-4432-99e2-cb5186e2578a" name="Changes" comment="" />
+      <created>1770468635984</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770468635984</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
